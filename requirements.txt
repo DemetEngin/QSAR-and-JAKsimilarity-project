@@ -1,0 +1,12 @@
+# qsar_pIC50.ipynb
+rdkit==2026.3.5
+scikit-learn==1.9.1
+scikit-fingerprints==2.1.0
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.1
+xgboost==3.4.1
+matplotlib==3.9.2
+
+# jak_similarity.ipynb
+biopython==1.88
