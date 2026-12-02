@@ -51,8 +51,6 @@ Similarity also counts identity, which is why the similarity score is higher tha
 
 * qsar_pIC50.ipynb - data cleaning, physicochemical/Lipinski summary, fingerprint/descriptor modeling, scaffold vs. random splits, and scaffold-mean baseline
 * jak_similarity.ipynb - pairwise/multiple sequence comparison of JAK1, JAK2, JAK3, and TYK2 (full-length and JH1 domain)
-* README.md - project report
-* requirements.txt - requirements for running
   
 The dataset is not included here, download `SMILES_Big_Data_Set.csv` from its original source and set `CSV_PATH` in the first cell.
 `jak_similarity.ipynb` needs four FASTA files from UniProt: P23458 (JAK1), O60674 (JAK2), P52333 (JAK3), P29597 (TYK2).
